@@ -1,0 +1,21 @@
+CINEMATIC STREET - free starter by Kairo Renders
+
+1. Install Blender (free): blender.org
+2. Unzip this folder.
+3. Open the Claude desktop app. Click Code at the top. Choose Local, then Open folder, and pick this folder.
+   (The Code tab needs a paid Claude plan. Pro is enough.)
+4. Paste this and press Enter:
+
+   Use the cinematic street skill. Build one street at night. Show me one picture first.
+
+Claude may ask before it runs Blender. That is normal: say yes.
+
+Things to try next
+- Make the road narrower and add more mist.
+- Give me a different street.
+- Show me the same street in grey.
+- Now make a 2 second clip with a slow camera move.
+
+If something breaks, copy the error, paste it to Claude, and ask it to fix it.
+
+You can use the results in your own videos, also commercially. Please don't resell this starter by itself.
