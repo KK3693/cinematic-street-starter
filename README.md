@@ -1,6 +1,6 @@
 # Cinematic Street: free starter for Claude and Blender
 
-Build one 3D street at night with Claude, then change it just by asking. By [Kairo Renders](https://www.youtube.com/@KairoRenders).
+Build one 3D street at night with Claude, then change it just by asking. By [Kairo Renders](https://www.youtube.com/channel/UC9K-OvpT8r30I75NKN-_bZQ).
 
 ![The street this starter makes](docs/preview.jpg)
 
